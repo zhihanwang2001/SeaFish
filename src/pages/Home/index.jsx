@@ -100,17 +100,19 @@ const Home = () => {
   return (
     <div className="home-page">
       {/* 顶部导航栏 */}
-      <div className="home-header">
-        <div className="header-content">
-          <div className="logo-section">
-            <span className="logo-icon">🐟</span>
-            <span className="logo-text">SeaFish 拼船</span>
-          </div>
-          <div className="avatar">
-            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Felix&backgroundColor=b6e3f4" alt="avatar" />
+      {activeTabBar === 'fishing' && (
+        <div className="home-header">
+          <div className="header-content">
+            <div className="logo-section">
+              <span className="logo-icon">🐟</span>
+              <span className="logo-text">SeaFish 拼船</span>
+            </div>
+            <div className="avatar">
+              <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Felix&backgroundColor=b6e3f4" alt="avatar" />
+            </div>
           </div>
         </div>
-      </div>
+      )}
 
       {/* 内容区域 */}
       <div className="home-content">

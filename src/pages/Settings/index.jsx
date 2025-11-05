@@ -9,11 +9,11 @@ const Settings = () => {
   return (
     <div className="settings-page">
       <div className="settings-header">
-        <div className="header-btn" onClick={() => navigate(-1)}>
+        <div className="header-btn" onClick={() => navigate('/home', { state: { tab: 'profile' } })}>
           <LeftOutline fontSize={24} />
         </div>
         <div className="header-title">设置</div>
-        <div className="header-btn"></div>
+        <div className="header-btn" style={{ visibility: 'hidden' }}></div>
       </div>
 
       <div className="settings-section">

@@ -34,17 +34,17 @@ const UserProfile = () => {
 
       {/* 统计卡片 */}
       <div className="stats-card">
-        <div className="stat-item" onClick={() => navigate('/order/list')}>
+        <div className="stat-item">
           <div className="stat-number">12</div>
-          <div className="stat-label">我的订单</div>
+          <div className="stat-label">出海次数</div>
         </div>
-        <div className="stat-item" onClick={() => navigate('/favorites')}>
-          <div className="stat-number">5</div>
-          <div className="stat-label">我的收藏</div>
+        <div className="stat-item">
+          <div className="stat-number">156</div>
+          <div className="stat-label">钓鱼总数</div>
         </div>
-        <div className="stat-item" onClick={() => navigate('/coupons')}>
-          <div className="stat-number">3</div>
-          <div className="stat-label">优惠券</div>
+        <div className="stat-item">
+          <div className="stat-number">Top 5%</div>
+          <div className="stat-label">排名</div>
         </div>
       </div>
 

@@ -9,11 +9,11 @@ const UserOrders = () => {
   return (
     <div className="userorders-page">
       <div className="orders-header">
-        <div className="header-btn" onClick={() => navigate(-1)}>
+        <div className="header-btn" onClick={() => navigate('/home', { state: { tab: 'profile' } })}>
           <LeftOutline fontSize={24} />
         </div>
         <div className="header-title">我的订单</div>
-        <div className="header-btn"></div>
+        <div className="header-btn" style={{ visibility: 'hidden' }}></div>
       </div>
       <OrderList />
     </div>

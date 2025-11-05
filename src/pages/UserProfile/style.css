@@ -1,6 +1,6 @@
 .userprofile-page {
-  min-height: 100vh;
   background: var(--color-background);
+  padding-bottom: var(--spacing-md);
 }
 
 .user-header {
@@ -69,12 +69,6 @@
   background: var(--color-white);
   padding: var(--spacing-lg) var(--spacing-md);
   text-align: center;
-  cursor: pointer;
-  transition: background var(--transition);
-}
-
-.stat-item:active {
-  background: var(--color-background);
 }
 
 .stat-number {
