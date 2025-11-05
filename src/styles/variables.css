@@ -1,0 +1,60 @@
+/* SeaFish 设计系统 - CSS变量 */
+
+:root {
+  /* 品牌主色 */
+  --color-primary: #1890FF;
+  --color-primary-hover: #40A9FF;
+  --color-primary-active: #096DD9;
+  --color-primary-light: #E6F7FF;
+
+  /* 功能色 */
+  --color-success: #52C41A;
+  --color-warning: #FAAD14;
+  --color-error: #F5222D;
+  --color-wechat: #07C160;
+
+  /* 中性色 */
+  --color-text-primary: #1F1F1F;
+  --color-text-secondary: #595959;
+  --color-text-tertiary: #BFBFBF;
+  --color-border: #E8E8E8;
+  --color-background: #F5F5F5;
+  --color-white: #FFFFFF;
+
+  /* 渐变色 */
+  --gradient-ocean: linear-gradient(135deg, #1890FF 0%, #096DD9 100%);
+  --gradient-success: linear-gradient(135deg, #52C41A 0%, #389E0D 100%);
+
+  /* 字体大小 */
+  --font-size-lg: 20px;
+  --font-size-md: 16px;
+  --font-size-base: 14px;
+  --font-size-sm: 12px;
+  --font-size-xs: 10px;
+
+  /* 字重 */
+  --font-weight-bold: 600;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  /* 间距 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-circle: 50%;
+
+  /* 阴影 */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+  /* 过渡 */
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

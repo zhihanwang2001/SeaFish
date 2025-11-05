@@ -1,0 +1,119 @@
+.agreement-page {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.agreement-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.header-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.agreement-content {
+  padding: var(--spacing-lg) var(--spacing-md);
+  background: var(--color-white);
+  margin: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  line-height: 1.8;
+}
+
+.agreement-content h1 {
+  font-size: 24px;
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  color: var(--color-text-primary);
+}
+
+.agreement-content h2 {
+  font-size: 18px;
+  font-weight: var(--font-weight-bold);
+  margin: var(--spacing-xl) 0 var(--spacing-md) 0;
+  color: var(--color-text-primary);
+}
+
+.agreement-content section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.agreement-content p {
+  margin: var(--spacing-sm) 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+}
+
+.agreement-content ul {
+  margin: var(--spacing-sm) 0;
+  padding-left: var(--spacing-lg);
+}
+
+.agreement-content li {
+  margin: var(--spacing-xs) 0;
+  color: var(--color-text-secondary);
+}
+
+.notice-box {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: #FFFBE6;
+  border-left: 4px solid var(--color-warning);
+  border-radius: var(--radius-md);
+  margin: var(--spacing-md) 0;
+}
+
+.notice-box.warn {
+  background: #FFF1F0;
+  border-left-color: var(--color-error);
+}
+
+.notice-icon {
+  font-size: 24px;
+}
+
+.notice-text strong {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-primary);
+}
+
+.notice-text p {
+  margin: 0;
+}
+
+.highlight {
+  color: var(--color-error);
+}
+
+.agreement-footer {
+  text-align: center;
+  padding-top: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.agreement-footer p {
+  margin: var(--spacing-xs) 0;
+}

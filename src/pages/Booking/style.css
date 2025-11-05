@@ -1,0 +1,198 @@
+.booking-page {
+  min-height: 100vh;
+  background: var(--color-background);
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-header {
+  background: var(--color-white);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.booking-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-md);
+}
+
+.step-content h2 {
+  font-size: 18px;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-md);
+}
+
+.step-desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.preference-section {
+  margin-bottom: var(--spacing-md);
+}
+
+.preference-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+  padding-left: 4px;
+}
+
+.inventory-tip {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: linear-gradient(135deg, #E6F7FF 0%, #BAE7FF 100%);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  box-shadow: 0 1px 4px rgba(24, 144, 255, 0.1);
+}
+
+.inventory-tip .tip-icon {
+  font-size: 18px;
+}
+
+.inventory-tip .tip-text {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  display: inline;
+}
+
+.inventory-tip .tip-text strong {
+  color: var(--color-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  margin: 0 2px;
+}
+
+.inventory-tip .tip-subtext {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-left: 4px;
+}
+
+.preference-radio,
+.timeslot-radio {
+  width: 100%;
+  padding: 8px var(--spacing-sm);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 6px;
+}
+
+.radio-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.radio-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.radio-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: 2px;
+  line-height: 1.3;
+}
+
+.radio-desc {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  line-height: 1.3;
+}
+
+/* 时段选择 */
+.timeslot-section {
+  margin-top: var(--spacing-lg);
+}
+
+.timeslot-title {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-sm);
+  padding-left: 4px;
+}
+
+.fullday-notice {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background: var(--color-background);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+}
+
+.fullday-notice .notice-icon {
+  font-size: 24px;
+}
+
+.order-summary {
+  background: var(--color-white);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) 0;
+}
+
+.summary-item .label {
+  color: var(--color-text-secondary);
+}
+
+.summary-item .value {
+  font-weight: var(--font-weight-medium);
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: var(--spacing-md) 0;
+}
+
+.price-item .price {
+  font-size: var(--font-size-lg);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.summary-tip {
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px dashed var(--color-border);
+}
+
+.summary-tip p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: var(--spacing-xs) 0;
+  line-height: 1.6;
+}
+
+.booking-footer {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--color-white);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.booking-footer button {
+  flex: 1;
+  height: 48px;
+}
